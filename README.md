@@ -175,5 +175,7 @@ Multi-platform Full Stack, Systems & Mobile Engineer with **18+ years of hands-o
   <a href="https://git.io/streak-stats">
     <img src="https://github-readme-streak-stats.herokuapp.com?user=stoutzero&theme=whatsapp-dark&timezone=%2B7" alt="GitHub Streak" />
   </a>
-
+  <br />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=stoutZero&layout=compact&theme=dark" alt="Top Languages" />
 </div>
+
